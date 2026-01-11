@@ -1,0 +1,13 @@
+# Chaves e Configurações
+.env
+config.py
+
+# Dados e Histórico (O usuário deve baixar os seus próprios)
+dados/
+*.csv
+
+# Python
+__pycache__/
+.venv/
+.vscode/
+.idea/
